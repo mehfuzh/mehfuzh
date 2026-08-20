@@ -16,6 +16,7 @@
 ## 🎯 Current Focus
 
 - Building [Smartloop](https://smartloop.ai) — a local AI agent harness with an OpenAI-compatible API; run quantized open models on your hardware, connect MCP servers, and build custom skills, no cloud required
+- Mining Google Analytics in the terminal with [anacraft](https://anacraft.dev) ⛏ — seven live GA4 panels, ore-textured bars, and achievement toasts when the numbers move
 - Building agentic workflows to extract information and generate new content
 - Fine-tuning local models and building LLM infrastructure
 - Occasionally writing about LLM fine-tuning, evaluation, and agentic design patterns
@@ -31,6 +32,7 @@
 ## 🚀 Currently Building
 
 - 🤖 **[Smartloop](https://smartloop.ai)** — Local AI orchestration. Multiple small models, one smart router. Your data stays on your machine.
+- ⛏ **[anacraft](https://anacraft.dev)** — Google Analytics, mined block by block. A Rust TUI dashboard for GA4 that treats your traffic like a cave system worth spelunking.
 
 ## 🛠️ Tech Stack
 
@@ -52,9 +54,21 @@
 ## 🔗 Connect
 
 - 🌐: [smartloop.ai](https://smartloop.ai)
+- ⛏: [anacraft.dev](https://anacraft.dev)
 - 𝕏: [@mehfuzh](https://x.com/mehfuzh)
 - 💼: [linkedin.com/in/mehfuzh](https://linkedin.com/in/mehfuzh)
 - 📧: [mehfuz@gmail.com](mailto:mehfuz@gmail.com)
+
+## 🏆 Achievements
+
+```
+[⛏]  Achievement Unlocked!    Stone Age            — first GA4 panel rendered
+[💎]  Achievement Unlocked!    DIAMONDS!            — traffic spike, toast fired
+[🧠]  Achievement Unlocked!    Local Legend         — 0 tokens left the machine
+[🐱]  Achievement Unlocked!    Tamed the Ocelot     — KitKat sat on the keyboard
+```
+
+<sub>Still working on *Never Dig Straight Down* — production has other ideas.</sub>
 
 ## 💬 Philosophy
 
@@ -62,6 +76,6 @@
 
 ---
 
-<sub>I have a cat named KitKat 🐱 · Puedes hablarme en español</sub>
+<sub>I have a cat named KitKat 🐱 · Puedes hablarme en español · Torches on the right wall, always 🔥</sub>
 
 
