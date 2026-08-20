@@ -59,17 +59,6 @@
 - 💼: [linkedin.com/in/mehfuzh](https://linkedin.com/in/mehfuzh)
 - 📧: [mehfuz@gmail.com](mailto:mehfuz@gmail.com)
 
-## 🏆 Achievements
-
-```
-[⛏]  Achievement Unlocked!    Stone Age            — first GA4 panel rendered
-[💎]  Achievement Unlocked!    DIAMONDS!            — traffic spike, toast fired
-[🧠]  Achievement Unlocked!    Local Legend         — 0 tokens left the machine
-[🐱]  Achievement Unlocked!    Tamed the Ocelot     — KitKat sat on the keyboard
-```
-
-<sub>Still working on *Never Dig Straight Down* — production has other ideas.</sub>
-
 ## 💬 Philosophy
 
 > "Think → Build → Repeat."
