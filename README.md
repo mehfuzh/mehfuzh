@@ -9,17 +9,16 @@
 </pre>
 </div>
 
-> **Applied AI Engineer · Co-Founder @ [Smartloop](https://smartloop.ai) · Local AI Orchestration 🧠**
+> **Applied AI Engineer · Founder · Builder 🧠**
 
 20+ years shipping software. Microsoft MVP (C#). Currently deep in LLM fine-tuning, multi-agent systems, and local AI inference. Previously building infra @anaplan, dev-tools @telerik. Now building [Smartloop](https://smartloop.ai) — run AI agents on your own machine, connect tools, build custom skills, and get things done without sending your data anywhere.
 
-## 🎯 Current Focus
+## 🎯 What I am doing
 - Building [ScreenForge](https://screenforge.studio/) — A screen recorder and video editor your AI agent can run. Connect Claude Code, Cursor, Codex or any MCP client, or use the agent built into the app, and get a finished video from one description.
-- Building [Smartloop](https://smartloop.ai) — a local AI agent harness with an OpenAI-compatible API; run quantized open models on your hardware, connect MCP servers, and build custom skills, no cloud required
+- Building [Docent](https://smartloop.ai/docent) — A local AI coding agent + decision engine inside the terminal to search web , write code and extract information from documents
 - Mining Google Analytics in the terminal with [anacraft](https://anacraft.dev) ⛏ — seven live GA4 panels, ore-textured bars, and achievement toasts when the numbers move
 - Building agentic workflows to extract information and generate new content
 - Fine-tuning local models and building LLM infrastructure
-- Occasionally writing about LLM fine-tuning, evaluation, and agentic design patterns
 
 ## 💻 AI & ML Expertise
 
@@ -27,12 +26,8 @@
 - **Evaluation**: LLM-as-judge, offline eval harnesses, benchmark design
 - **Serving**: OpenAI-compatible APIs, INT4/INT8 quantization, speculative decoding, distillation
 - **Agentic Systems**: Multi-agent coordination, RAG, text-to-SQL, tool use
-- **Languages**: Python, Go, TypeScript, C#
+- **Languages**: Python, Rust, TypeScript, react
 
-## 🚀 Currently Building
-
-- 🤖 **[Smartloop](https://smartloop.ai)** — Local AI orchestration. Multiple small models, one smart router. Your data stays on your machine.
-- ⛏ **[anacraft](https://anacraft.dev)** — Google Analytics, mined block by block. A Rust TUI dashboard for GA4 that treats your traffic like a cave system worth spelunking.
 
 ## 🛠️ Tech Stack
 
