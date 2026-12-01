@@ -9,7 +9,7 @@
 </pre>
 </div>
 
-> **Applied AI Engineer · Founder · Builder 🧠**
+>  **Applied AI Engineer · Co-Founder @ [Smartloop](https://smartloop.ai) · Decision Engine 🧠**
 
 20+ years shipping software. Microsoft MVP (C#). Currently deep in LLM fine-tuning, multi-agent systems, and local AI inference. Previously building infra @anaplan, dev-tools @telerik. Now building [Smartloop](https://smartloop.ai) — run AI agents on your own machine, connect tools, build custom skills, and get things done without sending your data anywhere.
 
