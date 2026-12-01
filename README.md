@@ -14,7 +14,7 @@
 20+ years shipping software. Microsoft MVP (C#). Currently deep in LLM fine-tuning, multi-agent systems, and local AI inference. Previously building infra @anaplan, dev-tools @telerik. Now building [Smartloop](https://smartloop.ai) — run AI agents on your own machine, connect tools, build custom skills, and get things done without sending your data anywhere.
 
 ## 🎯 Current Focus
-
+- Building [ScreenForge](https://screenforge.studio/) — A screen recorder and video editor your AI agent can run. Connect Claude Code, Cursor, Codex or any MCP client, or use the agent built into the app, and get a finished video from one description.
 - Building [Smartloop](https://smartloop.ai) — a local AI agent harness with an OpenAI-compatible API; run quantized open models on your hardware, connect MCP servers, and build custom skills, no cloud required
 - Mining Google Analytics in the terminal with [anacraft](https://anacraft.dev) ⛏ — seven live GA4 panels, ore-textured bars, and achievement toasts when the numbers move
 - Building agentic workflows to extract information and generate new content
